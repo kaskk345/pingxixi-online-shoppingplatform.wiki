@@ -18,6 +18,10 @@
 
 1. [第 1 次阶段性评审报告](https://github.com/kaskk345/pingxixi-online-shoppingplatform/wiki/%E7%AC%AC1%E6%AC%A1%E9%98%B6%E6%AE%B5%E6%80%A7%E8%AF%84%E5%AE%A1%E6%8A%A5%E5%91%8A)
 
+## 需求与设计文档
+
+- [需求规格说明书](https://github.com/kaskk345/pingxixi-online-shoppingplatform/wiki/%E9%9C%80%E6%B1%82%E8%A7%84%E6%A0%BC%E8%AF%B4%E6%98%8E%E4%B9%A6)
+
 ## 相关文档
 
 - [产品订单 Product Backlog](https://github.com/kaskk345/pingxixi-online-shoppingplatform/blob/main/产品订单_ProductBacklog.md)
