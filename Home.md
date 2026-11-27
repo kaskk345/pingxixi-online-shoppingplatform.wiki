@@ -37,7 +37,7 @@
 
 ## 相关文档
 
-- [产品订单 Product Backlog](https://github.com/kaskk345/pingxixi-online-shoppingplatform/blob/main/产品订单_ProductBacklog.md)
-- [冲刺订单 Sprint Backlog](https://github.com/kaskk345/pingxixi-online-shoppingplatform/blob/main/冲刺订单_SprintBacklog.md)
-- [端到端验证记录](https://github.com/kaskk345/pingxixi-online-shoppingplatform/blob/main/docs/端到端验证记录.md)
-- [README（快速开始）](https://github.com/kaskk345/pingxixi-online-shoppingplatform/blob/main/README.md)
+- [产品订单 Product Backlog](https://github.com/kaskk345/pingxixi-online-shoppingplatform/blob/master/产品订单_ProductBacklog.md)
+- [冲刺订单 Sprint Backlog](https://github.com/kaskk345/pingxixi-online-shoppingplatform/blob/master/冲刺订单_SprintBacklog.md)
+- [端到端验证记录](https://github.com/kaskk345/pingxixi-online-shoppingplatform/blob/master/docs/端到端验证记录.md)
+- [README（快速开始）](https://github.com/kaskk345/pingxixi-online-shoppingplatform/blob/master/README.md)
