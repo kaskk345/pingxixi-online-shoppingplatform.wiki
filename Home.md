@@ -24,9 +24,10 @@
 
 ## 成果验收
 
-1. [第 1 次成果验收](https://github.com/kaskk345/pingxixi-online-shoppingplatform/wiki/%E7%AC%AC1%E6%AC%A1%E6%88%90%E6%9E%9C%E9%AA%8C%E6%94%B6)
-2. [第 2 次成果验收](https://github.com/kaskk345/pingxixi-online-shoppingplatform/wiki/%E7%AC%AC2%E6%AC%A1%E6%88%90%E6%9E%9C%E9%AA%8C%E6%94%B6)
+1. [第 1 次成果验收](https://github.com/kaskk345/pingxixi-online-shoppingplatform/wiki/%E7%AC%AC1%E6%AC%A1%E6%88%90%E6%9E%9C%E9%AA%8C%E6%94%B6)（v0.1.0）
+2. [第 2 次成果验收](https://github.com/kaskk345/pingxixi-online-shoppingplatform/wiki/%E7%AC%AC2%E6%AC%A1%E6%88%90%E6%9E%9C%E9%AA%8C%E6%94%B6)（v0.2.0）
 3. [第 3 次成果验收](https://github.com/kaskk345/pingxixi-online-shoppingplatform/wiki/%E7%AC%AC3%E6%AC%A1%E6%88%90%E6%9E%9C%E9%AA%8C%E6%94%B6)（v0.3.0）
+4. [第 4 次成果验收](https://github.com/kaskk345/pingxixi-online-shoppingplatform/wiki/%E7%AC%AC4%E6%AC%A1%E6%88%90%E6%9E%9C%E9%AA%8C%E6%94%B6)（v0.4.0 · 挑战 B）
 
 ## 评审结果归纳
 
