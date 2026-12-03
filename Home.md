@@ -35,6 +35,7 @@
 - [需求规格说明书](https://github.com/kaskk345/pingxixi-online-shoppingplatform/wiki/%E9%9C%80%E6%B1%82%E8%A7%84%E6%A0%BC%E8%AF%B4%E6%98%8E%E4%B9%A6)
 - [构建部署与接入说明](https://github.com/kaskk345/pingxixi-online-shoppingplatform/wiki/%E6%9E%84%E5%BB%BA%E9%83%A8%E7%BD%B2%E4%B8%8E%E6%8E%A5%E5%85%A5%E8%AF%B4%E6%98%8E)
 - [测试用例与运行说明](https://github.com/kaskk345/pingxixi-online-shoppingplatform/wiki/%E6%B5%8B%E8%AF%95%E7%94%A8%E4%BE%8B%E4%B8%8E%E8%BF%90%E8%A1%8C%E8%AF%B4%E6%98%8E)
+- [第 5 次评审手动测试文档](https://github.com/kaskk345/pingxixi-online-shoppingplatform/wiki/%E7%AC%AC5%E6%AC%A1%E8%AF%84%E5%AE%A1%E6%89%8B%E5%8A%A8%E6%B5%8B%E8%AF%95%E6%96%87%E6%A1%A3)（支付 / 配送 / 售后 31 条手工用例与缺陷记录表）
 
 ## 相关文档
 
