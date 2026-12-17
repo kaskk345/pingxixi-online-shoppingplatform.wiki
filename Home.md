@@ -23,6 +23,8 @@
    - 配套：[需求 B 升级 · 更新内容整理](https://github.com/kaskk345/pingxixi-online-shoppingplatform/wiki/%E9%9C%80%E6%B1%82B_%E6%9B%B4%E6%96%B0%E5%86%85%E5%AE%B9%E6%95%B4%E7%90%86)（B.1 / B.2 逐条实现与实测）· [讲述版 PPT 逐页预览](https://github.com/kaskk345/pingxixi-online-shoppingplatform/wiki/%E7%AC%AC4%E6%AC%A1%E9%98%B6%E6%AE%B5%E6%80%A7%E8%AF%84%E5%AE%A1%E6%8A%A5%E5%91%8A#%E9%99%84%E6%B1%87%E6%8A%A5-ppt-%E4%B8%8E%E9%80%90%E9%A1%B5%E9%A2%84%E8%A7%88)
 5. [第 5 次阶段性评审报告](https://github.com/kaskk345/pingxixi-online-shoppingplatform/wiki/%E7%AC%AC5%E6%AC%A1%E9%98%B6%E6%AE%B5%E6%80%A7%E8%AF%84%E5%AE%A1%E6%8A%A5%E5%91%8A)（挑战 C：在线支付 / 快递配送 / 售后服务）
    - 配套：[需求 C 升级 · 更新内容整理](https://github.com/kaskk345/pingxixi-online-shoppingplatform/wiki/%E9%9C%80%E6%B1%82C_%E6%9B%B4%E6%96%B0%E5%86%85%E5%AE%B9%E6%95%B4%E7%90%86)（C.1 / C.2 / C.3 逐条实现与实测）· [讲述版 PPT 逐页预览](https://github.com/kaskk345/pingxixi-online-shoppingplatform/wiki/%E7%AC%AC5%E6%AC%A1%E9%98%B6%E6%AE%B5%E6%80%A7%E8%AF%84%E5%AE%A1%E6%8A%A5%E5%91%8A#%E9%99%84%E6%B1%87%E6%8A%A5-ppt-%E4%B8%8E%E9%80%90%E9%A1%B5%E9%A2%84%E8%A7%88)
+6. [第 6 次阶段性评审报告](https://github.com/kaskk345/pingxixi-online-shoppingplatform/wiki/%E7%AC%AC6%E6%AC%A1%E9%98%B6%E6%AE%B5%E6%80%A7%E8%AF%84%E5%AE%A1%E6%8A%A5%E5%91%8A)（Agent+ 智能体架构升级 · ACP 四阶段全链路落地）
+   - 配套：[Agent+ 智能体架构升级 · 更新内容整理](https://github.com/kaskk345/pingxixi-online-shoppingplatform/wiki/Agent%2B%E6%99%BA%E8%83%BD%E4%BD%93%E6%9E%B6%E6%9E%84%E5%8D%87%E7%BA%A7_%E6%9B%B4%E6%96%B0%E5%86%85%E5%AE%B9%E6%95%B4%E7%90%86)（阶段一至阶段四逐条实现、接口、实测与代码落点）· [讲述版 PPT 逐页预览](https://github.com/kaskk345/pingxixi-online-shoppingplatform/wiki/%E7%AC%AC6%E6%AC%A1%E9%98%B6%E6%AE%B5%E6%80%A7%E8%AF%84%E5%AE%A1%E6%8A%A5%E5%91%8A#%E9%99%84%E6%B1%87%E6%8A%A5-ppt-%E4%B8%8E%E9%80%90%E9%A1%B5%E9%A2%84%E8%A7%88)
 
 ## 成果验收
 
